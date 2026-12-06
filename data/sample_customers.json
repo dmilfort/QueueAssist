@@ -1,0 +1,31 @@
+
+[
+    {
+        "display_name": "Test Customer 001",
+        "visit_reason": "My phone is not working."
+    },
+    {
+        "display_name": "Test Customer 002",
+        "visit_reason": "I want to upgrade my device."
+    },
+    {
+        "display_name": "Test Customer 003",
+        "visit_reason": "I have a question about my bill."
+    },
+    {
+        "display_name": "Test Customer 004",
+        "visit_reason": "I want to return an accessory."
+    },
+    {
+        "display_name": "Test Customer 005",
+        "visit_reason": "I need to activate a new line."
+    },
+    {
+        "display_name": "Test Customer 006",
+        "visit_reason": "I need to set up my new phone."
+    },
+    {
+        "display_name": "Test Customer 007",
+        "visit_reason": "I need help."
+    }
+]
