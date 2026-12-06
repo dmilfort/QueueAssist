@@ -10,9 +10,8 @@ suggestions, developer decisions, validation, and revisions.
 ## Entry 1 — Project Planning and Setup
 
 ### AI Assistance
-AIs including ChatGPT and Claudr assisted in the final project
-instructions, planning the development stages, selecting
-the technology stack, and organizing the repository.
+
+AIs including ChatGPT and Claude assisted in the final project instructions, planning the development stages, selecting the technology stack, and organizing the repository.
 
 ### Developer Decisions
 The developer chose to continue the QueueAssist project
@@ -36,3 +35,71 @@ using Python and Streamlit.
 ### Limitations
 Application functionality has not yet been implemented
 or tested.
+
+
+## Entry 2 — Core Logic and Database Implementation
+
+### AI Assistance
+
+AIs including ChatGPT and Claude assisted in the final project instructions, planning the development stages, selecting the technology stack, and organizing the repository.
+
+### Design Decisions
+
+- Preserve employee authority over service decisions.
+- Use first-come, first-served routing as the default.
+- Require human review for ambiguous classifications.
+- Use SQLite for lightweight persistent storage.
+- Use parameterized SQL queries and foreign key constraints.
+- Save related database records within transactions.
+- Use temporary databases during automated testing.
+
+### Validation
+
+- Core queue management tests were executed.
+- Database tests were prepared to verify persistence,
+  record integrity, and transaction rollback.
+- Manual persistence verification was planned.
+
+### Limitations
+
+- The prototype currently uses rule-based classification.
+- Gemini integration has not yet been implemented.
+- Employee identities are simulated.
+- Full authorization controls remain to be implemented.
+- Concurrent multi-user database access is not supported.
+- Recovery of in-memory state after a database write
+  failure requires further implementation.
+
+
+## Entry 3 — Gemini AI Integration
+
+### AI Assistance
+
+AIs including ChatGPT and Claude assisted in the final project instructions, planning the development stages, selecting the technology stack, and organizing the repository.
+
+### Design Decisions
+
+- Restrict Gemini to approved service categories.
+- Treat customer visit reasons as untrusted input.
+- Validate AI-generated JSON responses.
+- Preserve employee authority over classifications.
+- Fall back to deterministic rules when Gemini fails.
+- Block recognizable sensitive information.
+- Keep API credentials outside the source repository.
+- Use mocked responses for reproducible automated tests.
+
+### Validation
+
+- Automated AI integration tests were prepared.
+- Live Gemini classification verification was planned.
+- Ambiguous request handling was included in testing.
+
+### Limitations
+
+- AI classification may be inaccurate.
+- Prompt injection safeguards are not foolproof.
+- Pattern-based sensitive data screening is incomplete.
+- Gemini availability depends on an external service.
+- The response-time requirement has not yet been
+  fully evaluated.
+- Employee review remains necessary.

@@ -1,4 +1,3 @@
-
 import pytest
 
 from src.rules import classify_request, recommend_route

@@ -1,4 +1,3 @@
-
 import pytest
 
 from src.queue_service import QueueService
