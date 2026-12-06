@@ -131,3 +131,93 @@ issues were identified and resolved:
 - The five-second response-time requirement has not
   yet been verified.
 - AI recommendations still require employee review.
+
+
+## Entry 4 — Streamlit User Interface
+
+### AI Assistance
+
+AIs including ChatGPT and Claude assisted in the final project instructions, planning the development stages, selecting the technology stack, and organizing the repository.
+
+### Implementation
+
+- Employee dashboard and queue statistics.
+- Customer check-in form.
+- AI classification display and review controls.
+- Deterministic service routing recommendations.
+- Customer status management.
+- Completed customer history.
+- Audit trail visualization.
+- Custom dark application theme.
+
+### Debugging and Revisions
+
+The routing recommendation display was revised
+to remove an immediate application rerun and
+provide direct feedback to the employee.
+
+### Validation
+
+- The Streamlit application launched successfully.
+- The user confirmed the application was working.
+- Routing rule R-03 correctly recommended a
+  Sales Associate for a Device Upgrade.
+- Routing explanations and human oversight
+  warnings were displayed successfully.
+
+### Limitations
+
+- Employee identity is currently simulated.
+- Role-based authorization is not yet implemented.
+- Routing acceptance and override decisions
+  require additional implementation.
+- Concurrent employee sessions are not supported.
+- Formal performance validation remains pending.
+
+## Entry 5 — Security and Human Oversight
+
+### Objective
+
+Strengthen QueueAssist by implementing role-based authorization, employee oversight, routing review controls, and supervisor escalation management.
+
+### AI Assistance
+
+AI assisted with:
+
+- Designing employee, supervisor, and viewer permissions.
+- Implementing a centralized security service.
+- Extending the existing queue service with backend authorization.
+- Implementing routing acceptance, rejection, and overrides.
+- Preventing outdated routing recommendations from being approved.
+- Restricting escalation resolution to supervisors.
+- Integrating security controls into the Streamlit interface.
+- Developing 39 additional automated tests.
+
+### Human Review and Revisions
+
+The implementation was divided into smaller stages to reduce the risk of introducing errors into the existing application.
+
+Inheritance was used to preserve the original queue service while extending its functionality with authorization controls.
+
+The developer requested simpler code comments without decorative separators. The Streamlit implementation was revised accordingly.
+
+The developer executed the automated tests locally and confirmed that all 94 tests passed. The updated Streamlit application was also launched and confirmed to work as intended.
+
+### Validation Results
+
+- Security permission tests: 17 passed.
+- Secure queue service tests: 22 passed.
+- Total automated tests: 94 passed.
+- Updated Streamlit interface: successfully launched and manually reviewed.
+
+### Limitations
+
+- User identities are simulated rather than authenticated.
+- The application is designed as a single-user educational prototype.
+- Routing decisions are recorded but do not dispatch actual employees.
+- Authorization failures without a valid customer ticket cannot be reliably persisted.
+- The application must only be used with synthetic customer information.
+
+### Human Authority
+
+AI-generated classifications and rule-based routing recommendations remain advisory. Employees retain authority over classification and routing decisions, while supervisors are responsible for resolving escalated tickets.
