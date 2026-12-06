@@ -4,8 +4,8 @@ from src.models import AuditEvent
 
 class AuditService:
 
-    def __init__(self):
-        self._events = []
+    def __init__(self, existing_events=None):
+        self._events = list(existing_events or [])
 
     def record(
         self,
