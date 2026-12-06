@@ -30,3 +30,9 @@ htmlcov/
 # IDE settings
 .vscode/
 .idea/
+
+# Test coverage files
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
