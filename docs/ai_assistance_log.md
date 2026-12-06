@@ -103,3 +103,31 @@ AIs including ChatGPT and Claude assisted in the final project instructions, pla
 - The response-time requirement has not yet been
   fully evaluated.
 - Employee review remains necessary.
+
+
+### Debugging and Revisions
+
+During live Gemini integration testing, the following
+issues were identified and resolved:
+
+- The original Gemini model alias was unavailable.
+- Gemini 2.5 Flash was unavailable to new users.
+- The model was changed to gemini-3.5-flash-lite.
+- The original four-second timeout violated Gemini's
+  minimum deadline requirement of ten seconds.
+- The timeout was increased to thirty seconds.
+
+### Validation Results
+
+- 55 automated tests passed in 1.56 seconds before
+  the timeout adjustment.
+- Rule-based fallback successfully handled API failures.
+- Live Gemini classification was successfully verified
+  using the AI-GEMINI-01 source identifier.
+
+### Remaining Limitations
+
+- Gemini depends on external API availability.
+- The five-second response-time requirement has not
+  yet been verified.
+- AI recommendations still require employee review.
