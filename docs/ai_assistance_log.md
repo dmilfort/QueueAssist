@@ -1,9 +1,8 @@
-
 # QueueAssist — AI Assistance Log
 
 ## Purpose
 
-This document records the use of generative AI throughout
+This document will the use of generative AI throughout
 the development of QueueAssist, including generated
 suggestions, developer decisions, validation, and revisions.
 
@@ -221,3 +220,91 @@ The developer executed the automated tests locally and confirmed that all 94 tes
 ### Human Authority
 
 AI-generated classifications and rule-based routing recommendations remain advisory. Employees retain authority over classification and routing decisions, while supervisors are responsible for resolving escalated tickets.
+
+## Entry 6 — Comprehensive Automated Validation
+
+### Objective
+
+Evaluate QueueAssist's backend reliability through expanded workflow testing and measurable code coverage analysis.
+
+### AI Assistance
+
+AI assisted with:
+
+- Selecting pytest-cov for statement coverage measurement.
+- Designing 12 additional end-to-end workflow tests.
+- Creating simulated AI failure scenarios.
+- Testing database persistence across service restarts.
+- Evaluating authorization and human oversight throughout complete workflows.
+- Interpreting the generated coverage report.
+- Documenting validation results and limitations.
+
+### Human Review and Revisions
+
+The developer installed the coverage testing dependency, implemented the workflow tests, executed the test suite locally, and generated an HTML coverage report.
+
+The developer provided a screenshot of the coverage results for review.
+
+A decision was made to prioritize meaningful functional testing rather than pursuing 100% statement coverage solely as a numerical objective.
+
+### Validation Results
+
+- Backend statement coverage: 95%.
+- Initial coverage target: 90%.
+- Total executable statements: 522.
+- Covered statements: 495.
+- Uncovered statements: 27.
+- Excluded statements: 0.
+
+### Limitations
+
+The coverage results do not establish complete correctness, production-grade security, live AI reliability, or frontend test coverage.
+
+Mocked AI responses were used for reproducible automated testing. Live AI behavior requires separate manual validation.
+
+
+## Entry 7 — Architecture and Project Documentation
+
+### Objective
+
+Prepare clear architecture diagrams, requirements traceability,
+installation instructions, and repository documentation for
+the final project submission.
+
+### AI Assistance
+
+ChatGPT and Claude assisted with:
+
+- Creating the system architecture diagram.
+- Creating the UML class diagram.
+- Creating the sequence diagram.
+- Creating the activity diagram.
+- Refining Mermaid diagram syntax.
+- Documenting architectural decisions.
+- Preparing the project README.
+- Mapping functional requirements to implementation and tests.
+- Preparing contribution and development guidelines.
+
+### Human Review and Revisions
+
+encountered Mermaid syntax errors while
+preparing the architecture diagrams.
+
+The diagram code was revised to improve compatibility.
+The developer subsequently rendered and exported the diagrams
+as SVG files and added them to the project repository.
+
+The documentation was prepared to distinguish implemented
+functionality from production capabilities that remain
+outside the prototype scope.
+
+### Limitations
+
+The architecture diagrams simplify selected internal
+implementation details for readability.
+
+Formal performance guarantees, production authentication,
+and concurrent-user operation have not been validated.
+
+Documentation and diagrams should be reviewed against
+the final source code before submission.

@@ -70,9 +70,7 @@ class QueueService:
             self._decisions = []
             self.audit = AuditService()
 
-    # --------------------------------------------------
     # Database Persistence
-    # --------------------------------------------------
 
     def _persist(self):
         if self.database is not None:
@@ -83,9 +81,7 @@ class QueueService:
                 self.audit.get_events()
             )
 
-    # --------------------------------------------------
     # Customer Check-In
-    # --------------------------------------------------
 
     def check_in(
         self,
@@ -136,9 +132,7 @@ class QueueService:
 
         return entry
 
-    # --------------------------------------------------
     # Queue Retrieval
-    # --------------------------------------------------
 
     def get_entry(self, entry_id):
         if entry_id not in self._entries:
@@ -160,9 +154,7 @@ class QueueService:
             key=lambda entry: entry.check_in_at
         )
 
-    # --------------------------------------------------
     # Customer Classification
-    # --------------------------------------------------
 
     def classify_customer(self, entry_id):
         entry = self.get_entry(entry_id)
@@ -214,9 +206,7 @@ class QueueService:
 
         return recommendation
 
-    # --------------------------------------------------
     # Employee Classification Review
-    # --------------------------------------------------
 
     def review_classification(
         self,
@@ -291,9 +281,7 @@ class QueueService:
 
         return entry
 
-    # --------------------------------------------------
     # Service Routing Recommendations
-    # --------------------------------------------------
 
     def suggest_route(self, entry_id):
         entry = self.get_entry(entry_id)
@@ -318,9 +306,7 @@ class QueueService:
 
         return recommendation
 
-    # --------------------------------------------------
     # Next Customer Recommendation
-    # --------------------------------------------------
 
     def suggest_next(self):
         recommendation = recommend_next_customer(
@@ -344,9 +330,7 @@ class QueueService:
 
         return recommendation
 
-    # --------------------------------------------------
     # Recommendation History
-    # --------------------------------------------------
 
     def get_recommendations(self, entry_id=None):
         recommendations = list(
@@ -362,9 +346,7 @@ class QueueService:
             if recommendation.entry_id == entry_id
         ]
 
-    # --------------------------------------------------
     # Customer Status Management
-    # --------------------------------------------------
 
     def update_status(
         self,
@@ -415,16 +397,12 @@ class QueueService:
 
         return entry
 
-    # --------------------------------------------------
     # Employee Decision History
-    # --------------------------------------------------
 
     def get_review_decisions(self):
         return list(self._decisions)
 
-    # --------------------------------------------------
     # Dashboard Statistics
-    # --------------------------------------------------
 
     def get_statistics(self):
         entries = list(self._entries.values())
